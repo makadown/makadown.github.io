@@ -1,0 +1,745 @@
+{
+  "ui": {
+    "es": {
+      "nav": {
+        "about": "Perfil",
+        "projects": "Proyectos",
+        "experience": "Experiencia",
+        "education": "Educación",
+        "contact": "Contacto"
+      },
+      "actions": {
+        "viewProjects": "Ver proyectos",
+        "printCv": "Imprimir / PDF",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "contactMe": "Enviar correo",
+        "backToTop": "Volver arriba",
+        "toggleTheme": "Cambiar tema",
+        "toggleLang": "EN"
+      },
+      "sections": {
+        "aboutTitle": "Perfil Profesional",
+        "skillsTitle": "Stack Tecnológico y Especialidades",
+        "projectsTitle": "Proyectos y Casos de Estudio",
+        "projectsSubtitle": "Soluciones empresariales en TI, transformación digital, abasto y demos técnicos de investigación.",
+        "experienceTitle": "Trayectoria Profesional",
+        "experienceSubtitle": "Más de 20 años construyendo, integrando y dando soporte a sistemas de misión crítica.",
+        "educationTitle": "Formación Académica",
+        "certificationsTitle": "Certificaciones",
+        "languagesTitle": "Idiomas",
+        "contactTitle": "Contacto",
+        "contactSubtitle": "¿Tienes un reto en desarrollo de software, transformación digital, TI o abasto? Conversemos."
+      },
+      "badges": {
+        "caseStudy": "Caso de estudio",
+        "demo": "Demo / R&D",
+        "privateCode": "Código privado / institucional"
+      },
+      "emptyFilter": "Aún no hay proyectos publicados en esta categoría. Puedes agregarlos fácilmente en data/cv.json."
+    },
+    "en": {
+      "nav": {
+        "about": "Profile",
+        "projects": "Projects",
+        "experience": "Experience",
+        "education": "Education",
+        "contact": "Contact"
+      },
+      "actions": {
+        "viewProjects": "View Projects",
+        "printCv": "Print / PDF",
+        "linkedin": "LinkedIn",
+        "github": "GitHub",
+        "contactMe": "Send Email",
+        "backToTop": "Back to top",
+        "toggleTheme": "Toggle theme",
+        "toggleLang": "ES"
+      },
+      "sections": {
+        "aboutTitle": "Professional Profile",
+        "skillsTitle": "Tech Stack & Core Competencies",
+        "projectsTitle": "Projects & Case Studies",
+        "projectsSubtitle": "Enterprise IT solutions, digital transformation, supply chain workflows, and R&D technical demos.",
+        "experienceTitle": "Career Experience",
+        "experienceSubtitle": "Over 20 years building, integrating, and supporting mission-critical software systems.",
+        "educationTitle": "Education",
+        "certificationsTitle": "Certifications",
+        "languagesTitle": "Languages",
+        "contactTitle": "Contact",
+        "contactSubtitle": "Have a challenge in software engineering, digital transformation, IT, or supply chain operations? Let's talk."
+      },
+      "badges": {
+        "caseStudy": "Case Study",
+        "demo": "Demo / R&D",
+        "privateCode": "Private / Enterprise Code"
+      },
+      "emptyFilter": "No projects published in this category yet. You can easily add them in data/cv.json."
+    }
+  },
+  "profile": {
+    "name": "Mario Arturo Serrano Flores",
+    "shortName": "Mario Serrano",
+    "photo": "assets/profile.jpg",
+    "email": "isc.serrano.flores@gmail.com",
+    "location": {
+      "es": "Baja California, México",
+      "en": "Baja California, Mexico"
+    },
+    "role": {
+      "es": "Ingeniero de Software · Analista e Investigador de Sistemas TI",
+      "en": "Software Engineer · IT Systems Analyst & Researcher"
+    },
+    "tagline": {
+      "es": "Más de 20 años impulsando desarrollo web, soporte de aplicaciones, análisis de procesos y transformación digital.",
+      "en": "Over 20 years driving web development, application support, process analysis, and digital transformation."
+    },
+    "summary": {
+      "es": [
+        "Ingeniero de Software con más de 20 años de experiencia en la industria de TI, especializado en desarrollo web full-stack, soporte a aplicaciones críticas y análisis de procesos. Me caracterizo por una alta capacidad de adaptación para enfrentar nuevos retos tecnológicos y organizacionales, incluso partiendo desde cero.",
+        "Domino tecnologías como TypeScript, C# y Java, con amplia trayectoria en Angular, .NET Framework / .NET Core, Web APIs, SQL Server, Oracle y herramientas de automatización empresarial como Microsoft Power Automate, SharePoint y Office 365.",
+        "Actualmente colaboro en la transformación digital del sector salud federal (IMSS Bienestar), diseñando soluciones transversales para optimizar flujos de trabajo en áreas operativas, administrativas, de TI y de abasto, incorporando además flujos de desarrollo acelerado con IA generativa y agentes de ingeniería (ChatGPT, Codex y Antigravity)."
+      ],
+      "en": [
+        "Software Engineer with over 20 years of experience in the IT industry, specializing in full-stack web development, mission-critical application support, and process analysis. Known for strong adaptability to tackle new technical and organizational challenges—even starting from scratch.",
+        "Skilled in TypeScript, C#, and Java, with extensive experience in Angular, .NET Framework / .NET Core, Web APIs, SQL Server, Oracle, and enterprise automation tools including Microsoft Power Automate, SharePoint, and Office 365.",
+        "Currently supporting digital transformation in the federal healthcare sector (IMSS Bienestar), delivering cross-departmental solutions to optimize workflows across IT, administrative, and supply chain operations, while actively applying generative AI and agentic engineering tools (ChatGPT, Codex, and Antigravity)."
+      ]
+    },
+    "stats": [
+      {
+        "value": "20+",
+        "label": {
+          "es": "Años en TI",
+          "en": "Years in IT"
+        }
+      },
+      {
+        "value": "M.Sc.",
+        "label": {
+          "es": "Cómputo Distribuido",
+          "en": "Distributed Computing"
+        }
+      },
+      {
+        "value": "ES / EN / FR",
+        "label": {
+          "es": "Perfil Multilingüe",
+          "en": "Multilingual Profile"
+        }
+      }
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/mario-arturo-serrano-flores-b55a0714/",
+      "github": "https://github.com/makadown",
+      "githubRepos": "https://github.com/makadown?tab=repositories",
+      "githubOrg": "https://github.com/makadown-coders?tab=repositories",
+      "codepen": "https://codepen.io/makadown"
+    }
+  },
+  "skills": [
+    {
+      "group": {
+        "es": "Backend y APIs",
+        "en": "Backend & APIs"
+      },
+      "items": [
+        "C#",
+        ".NET Framework 4.7",
+        ".NET Core / .NET 5+",
+        "ASP.NET Web API",
+        "Java",
+        "Spring Boot",
+        "NestJS",
+        "Node.js"
+      ]
+    },
+    {
+      "group": {
+        "es": "Frontend y Web",
+        "en": "Frontend & Web"
+      },
+      "items": [
+        "TypeScript",
+        "Angular (9–17+)",
+        "NgRx / Redux",
+        "React 18 (Vite)",
+        "HTML5 / CSS3",
+        "JavaScript ES6+"
+      ]
+    },
+    {
+      "group": {
+        "es": "IA Generativa y Desarrollo Agéntico",
+        "en": "Generative AI & Agentic Development"
+      },
+      "items": [
+        "ChatGPT",
+        "Codex",
+        "Antigravity",
+        "OpenAI API",
+        { "es": "Ingeniería de Prompts", "en": "Prompt Engineering" },
+        { "es": "Desarrollo Asistido por IA", "en": "AI-Assisted Development" }
+      ]
+    },
+    {
+      "group": {
+        "es": "Automatización, TI y Abasto",
+        "en": "Automation, IT & Operations"
+      },
+      "items": [
+        "Microsoft Power Automate",
+        "SharePoint",
+        "Office 365",
+        { "es": "Análisis de Procesos", "en": "Process Analysis" },
+        { "es": "Soporte a Aplicaciones", "en": "Application Support" },
+        { "es": "Transformación Digital", "en": "Digital Transformation" }
+      ]
+    },
+    {
+      "group": {
+        "es": "Datos, Arquitectura y Metodologías",
+        "en": "Data, Architecture & Practices"
+      },
+      "items": [
+        "SQL Server",
+        "Oracle DB",
+        "Git / GitHub",
+        { "es": "Microservicios", "en": "Microservices" },
+        { "es": "Certificados SSL", "en": "SSL Certificates" },
+        "Kanban / Agile"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "all",
+      "label": {
+        "es": "Todos",
+        "en": "All"
+      }
+    },
+    {
+      "id": "abasto",
+      "label": {
+        "es": "Abasto y Operaciones",
+        "en": "Supply Chain & Ops"
+      }
+    },
+    {
+      "id": "ti",
+      "label": {
+        "es": "TI y Arquitectura",
+        "en": "IT & Architecture"
+      }
+    },
+    {
+      "id": "demos",
+      "label": {
+        "es": "Demos y R&D",
+        "en": "Demos & R&D"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "imss-transformacion-digital",
+      "type": "case-study",
+      "categories": ["ti", "abasto"],
+      "year": {
+        "es": "2024 – Actualidad",
+        "en": "2024 – Present"
+      },
+      "title": {
+        "es": "Transformación Digital y Optimización de Flujos — Sector Salud",
+        "en": "Digital Transformation & Workflow Optimization — Healthcare Sector"
+      },
+      "organization": "IMSS Bienestar",
+      "description": {
+        "es": "Análisis de sistemas, desarrollo e investigación tecnológica aplicada para modernizar flujos interdepartamentales en el sector salud federal, integrando herramientas de automatización y colaboración para procesos operativos, de TI y de abasto.",
+        "en": "Systems analysis, software development, and applied technology research to modernize cross-departmental workflows in the federal healthcare sector, integrating automation and collaboration tools across IT and supply operations."
+      },
+      "highlights": {
+        "es": [
+          "Dashboard de Abasto para monitoreo de recepción de medicamentos y material de curación, cumplimiento de entregas, existencias por unidad y seguimiento de proveedores.",
+          "Integración y automatización de procesos internos con Microsoft Power Automate, SharePoint y Office 365."
+        ],
+        "en": [
+          "Supply Chain Dashboard monitoring medication and medical supply reception, delivery compliance, inventory by facility, and supplier performance.",
+          "Internal process integration and automation using Microsoft Power Automate, SharePoint, and Office 365."
+        ]
+      },
+      "tech": ["Dashboard Abasto", "Power Automate", "SharePoint", "Office 365", "Systems Analysis"],
+      "image": "assets/imssb-dashboard-abasto.jpg",
+      "links": []
+    },
+    {
+      "id": "imssb-lista-asistencia",
+      "type": "demo",
+      "categories": ["ti", "demos"],
+      "year": "2026",
+      "title": {
+        "es": "Generador de Listas de Asistencia — IMSS-BIENESTAR BC",
+        "en": "Attendance Sheet Generator — IMSS-BIENESTAR BC"
+      },
+      "organization": "IMSS Bienestar · Recursos Humanos",
+      "description": {
+        "es": "Aplicación web utilitaria para la Coordinación Estatal IMSS-BIENESTAR Baja California que genera listas de asistencia oficiales en formato Word (.docx) con vista previa en vivo, cálculo automático de días hábiles, fines de semana y descansos generales, procesando todo localmente en el navegador sin enviar datos a servidores externos.",
+        "en": "Utility web app for IMSS-BIENESTAR Baja California that generates official Word (.docx) attendance sheets with live preview and automatic calculation of working days, weekends, and holidays—processed 100% client-side with zero data sent to external servers."
+      },
+      "tech": ["Web App", "Client-Side .docx", "Netlify", "HR / IT Automation"],
+      "image": "assets/imssb-lista-asistencia.jpg",
+      "links": [
+        {
+          "label": { "es": "Ver en vivo", "en": "See Live" },
+          "url": "https://imssb-bc-lista-asistencia.netlify.app/",
+          "primary": true
+        },
+        {
+          "label": { "es": "Código fuente", "en": "Source Code" },
+          "url": "https://github.com/makadown-coders/imssb-lista-asistencia",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "cetys-pagos-portales",
+      "type": "case-study",
+      "categories": ["ti"],
+      "year": "2010 – 2018",
+      "title": {
+        "es": "Pagos en Línea Bancarios y Portales Institucionales",
+        "en": "Online Banking Payments & Campus Portals"
+      },
+      "organization": "CETYS Universidad",
+      "description": {
+        "es": "Desarrollo de un módulo de pagos estudiantiles en línea sobre JBoss Portal con Java Portlets integrado con servicios bancarios de Santander, además de optimización del sistema de evaluación docente y gestión de certificados digitales SSL para portales del campus.",
+        "en": "Developed an online student payments module on JBoss Portal using Java Portlets integrated with Santander banking services, alongside teacher evaluation system optimization and SSL digital certificate implementation for campus portals."
+      },
+      "highlights": {
+        "es": [
+          "Intercambio seguro de información con servicios bancarios Santander.",
+          "Soporte continuo y mejora de rendimiento en portales estudiantiles y evaluación docente."
+        ],
+        "en": [
+          "Secure integration and data exchange with Santander banking services.",
+          "Ongoing support and performance optimization for student portals and faculty evaluations."
+        ]
+      },
+      "tech": ["JBoss Portal", "Java Portlets", "Banking Integration", "SSL Certificates", "Portal Support"],
+      "image": "assets/cetys-pago-en-linea.jpg",
+      "links": []
+    },
+    {
+      "id": "angular-gpt",
+      "type": "demo",
+      "categories": ["demos"],
+      "year": "2024",
+      "title": {
+        "es": "AngularGpt App",
+        "en": "AngularGpt App"
+      },
+      "organization": "R&D · OpenAI",
+      "description": {
+        "es": "Proyecto de investigación en Inteligencia Artificial desarrollado con Angular 17 y NestJS para explorar las capacidades de la API de OpenAI (asistentes, streaming, audio, generación de imágenes y traducción).",
+        "en": "AI research project built with Angular 17 and NestJS to explore OpenAI API capabilities including assistants, streaming responses, audio, image generation, and translation."
+      },
+      "tech": ["Angular 17", "NestJS", "TypeScript", "OpenAI API"],
+      "image": "assets/angular-gpt.png",
+      "links": [
+        {
+          "label": { "es": "Video Demo 01", "en": "Demo Video 01" },
+          "url": "https://www.youtube.com/watch?v=W1M0y5xW4mQ",
+          "primary": true
+        },
+        {
+          "label": { "es": "Video Demo 02", "en": "Demo Video 02" },
+          "url": "https://www.youtube.com/watch?v=0x3p96Sx7_Q",
+          "primary": true
+        },
+        {
+          "label": { "es": "Código (Front)", "en": "Source (Front)" },
+          "url": "https://github.com/makadown/angular-gpt",
+          "primary": false
+        },
+        {
+          "label": { "es": "Código (Back)", "en": "Source (Back)" },
+          "url": "https://github.com/makadown/nest-gpt",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "id": "incomes-expenses",
+      "type": "demo",
+      "categories": ["demos"],
+      "year": "2023",
+      "title": {
+        "es": "Incomes / Expenses App",
+        "en": "Incomes / Expenses App"
+      },
+      "organization": "R&D · Angular & NgRx",
+      "description": {
+        "es": "Aplicación web de control de ingresos y egresos desarrollada como investigación práctica de gestión de estado con arquitectura Redux en Angular utilizando NgRx y despliegue en Firebase.",
+        "en": "Income and expense tracking web application built as part of a Redux state-management study in Angular using NgRx and deployed on Firebase."
+      },
+      "tech": ["Angular", "NgRx / Redux", "TypeScript", "Firebase"],
+      "image": "assets/ingresos-egresos.png",
+      "links": [
+        {
+          "label": { "es": "Ver en vivo", "en": "See Live" },
+          "url": "https://ingreso-egreso-app-91cdb.web.app",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": "heroes-app",
+      "type": "demo",
+      "categories": ["demos"],
+      "year": "2024",
+      "title": {
+        "es": "Heroes App",
+        "en": "Heroes App"
+      },
+      "organization": "R&D · React 18",
+      "description": {
+        "es": "Proyecto demostrativo construido con React 18 y Vite para explorar mejoras modernas del ecosistema React, enrutamiento, búsqueda reactiva y despliegue en GitHub Pages.",
+        "en": "Demo application built with React 18 and Vite to explore modern React features, routing, reactive search, and GitHub Pages deployment."
+      },
+      "tech": ["React 18", "Vite", "JavaScript", "GitHub Pages"],
+      "image": "assets/react-heroes-app.png",
+      "links": [
+        {
+          "label": { "es": "Ver en vivo", "en": "See Live" },
+          "url": "https://makadown.github.io/react-heroes-app/",
+          "primary": true
+        },
+        {
+          "label": { "es": "Código fuente", "en": "Source Code" },
+          "url": "https://github.com/makadown/react-heroes-app",
+          "primary": false
+        }
+      ]
+    }
+  ],
+  "githubNotice": {
+    "title": {
+      "es": "Más proyectos y laboratorios disponibles en GitHub",
+      "en": "More projects & code labs available on GitHub"
+    },
+    "description": {
+      "es": "Mis repositorios en GitHub (@makadown-coders y @makadown) albergan proyectos adicionales de soluciones aplicadas, backend, frontend, microservicios y laboratorios técnicos disponibles para consulta.",
+      "en": "My GitHub repositories (@makadown-coders and @makadown) host additional applied solutions, backend, frontend, microservices, and technical labs available for review."
+    },
+    "links": [
+      {
+        "label": {
+          "es": "Repositorios @makadown-coders",
+          "en": "@makadown-coders Repositories"
+        },
+        "url": "https://github.com/makadown-coders?tab=repositories",
+        "primary": true
+      },
+      {
+        "label": {
+          "es": "Perfil personal @makadown",
+          "en": "Personal Profile @makadown"
+        },
+        "url": "https://github.com/makadown?tab=repositories",
+        "primary": false
+      }
+    ]
+  },
+  "experience": [
+    {
+      "company": "IMSS Bienestar",
+      "role": {
+        "es": "Analista e Investigador de Sistemas TI",
+        "en": "IT Systems Analyst and Researcher"
+      },
+      "period": {
+        "es": "Julio 2024 – Actualidad",
+        "en": "July 2024 – Present"
+      },
+      "location": {
+        "es": "Baja California, México",
+        "en": "Baja California, Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Impulso a la transformación digital y soluciones transversales mediante análisis de sistemas, desarrollo e investigación tecnológica aplicada en el sector salud federal.",
+          "Formulación de recomendaciones técnicas para optimizar flujos de trabajo y elevar la eficiencia departamental integrando nuevas herramientas y sistemas (incluyendo Power Automate, SharePoint y Office 365)."
+        ],
+        "en": [
+          "Supporting digital transformation and cross-departmental solutions through system analysis, development, and applied technology research in the federal health sector.",
+          "Delivering technical recommendations to optimize workflows and improve departmental efficiency through the integration of new tools and systems (including Power Automate, SharePoint, and Office 365)."
+        ]
+      },
+      "tech": ["Power Automate", "SharePoint", "Office 365", "Systems Analysis", "Digital Transformation"]
+    },
+    {
+      "company": "Vanco",
+      "role": {
+        "es": "Ingeniero de Software",
+        "en": "Software Engineer"
+      },
+      "period": {
+        "es": "Junio 2021 – Marzo 2024",
+        "en": "June 2021 – March 2024"
+      },
+      "location": {
+        "es": "Cancún, Quintana Roo, México",
+        "en": "Cancun, Quintana Roo, Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Desarrollo de nuevas funcionalidades y soporte evolutivo para una plataforma educativa comunitaria en línea orientada a la gestión de clases, programas, inscripciones y eventos.",
+          "Trabajo full-stack con C# (.NET Framework), Angular 10+ y SQL Server."
+        ],
+        "en": [
+          "Provided ongoing support and built new features for an online education community platform managing classes, programs, enrollments, and events.",
+          "Full-stack engineering with C# (.NET Framework), Angular 10+, and SQL Server."
+        ]
+      },
+      "tech": ["C#", ".NET Framework", "Angular 10+", "SQL Server"]
+    },
+    {
+      "company": "Eslabón Systems",
+      "role": {
+        "es": "Desarrollador Angular / .NET",
+        "en": "Angular / .NET Developer"
+      },
+      "period": {
+        "es": "Febrero 2019 – Mayo 2021",
+        "en": "February 2019 – May 2021"
+      },
+      "location": {
+        "es": "Guadalajara, Jalisco, México",
+        "en": "Guadalajara, Jalisco, Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Integrante del equipo de desarrollo de una plataforma web de nómina empresarial construida con C# (.NET Core 3.1) y Angular 9+."
+        ],
+        "en": [
+          "Member of the engineering team building an enterprise web payroll platform using C# (.NET Core 3.1) and Angular 9+."
+        ]
+      },
+      "tech": ["C#", ".NET Core 3.1", "Angular 9+", "Web API"]
+    },
+    {
+      "company": "CETYS Universidad",
+      "role": {
+        "es": "Profesional Especializado",
+        "en": "Specialized Professional"
+      },
+      "period": {
+        "es": "Diciembre 2010 – Septiembre 2018",
+        "en": "December 2010 – September 2018"
+      },
+      "location": {
+        "es": "Tijuana, Baja California, México",
+        "en": "Tijuana, Baja California, Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Soporte y mantenimiento continuo de portales institucionales del campus.",
+          "Desarrollo de pagos estudiantiles en línea con Java Portlets, integrando y extrayendo información de servicios bancarios de Santander.",
+          "Implementación, soporte y optimización del código de proveedor para la evaluación docente en línea.",
+          "Generación e implementación de credenciales y certificados digitales SSL firmados para portales estudiantiles."
+        ],
+        "en": [
+          "Supported and maintained institutional campus portals.",
+          "Developed online student payment modules with Java Portlets interacting with Santander banking services.",
+          "Implemented and optimized vendor code for the online faculty evaluation system.",
+          "Generated and deployed provider-signed SSL digital certificates for student portals."
+        ]
+      },
+      "tech": ["JBoss Portal", "Java Portlets", "Santander API", "SSL", "Portal Support"]
+    },
+    {
+      "company": "Manpower",
+      "role": {
+        "es": "Desarrollador Móvil",
+        "en": "Mobile Developer"
+      },
+      "period": {
+        "es": "Julio 2008 – Mayo 2009",
+        "en": "July 2008 – May 2009"
+      },
+      "location": {
+        "es": "México",
+        "en": "Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Desarrollo y soporte en C y C++ de videojuegos móviles sobre la plataforma BREW (Binary Runtime Environment for Wireless).",
+          "Adaptación y gestión de títulos para dispositivos LG, Huawei y Nokia en operadores de EE. UU. como Verizon y Cricket."
+        ],
+        "en": [
+          "Developed and supported C and C++ mobile video games on Binary Runtime Environment for Wireless (BREW).",
+          "Managed device porting and QA for LG, Huawei, and Nokia handsets across Verizon, Cricket, and other US carriers."
+        ]
+      },
+      "tech": ["C", "C++", "BREW Mobile"]
+    },
+    {
+      "company": "Bufete de Tecnología y Soluciones Avanzadas, S.C.",
+      "role": {
+        "es": "Desarrollador Desktop",
+        "en": "Desktop Developer"
+      },
+      "period": {
+        "es": "Mayo 2006 – Julio 2008",
+        "en": "May 2006 – July 2008"
+      },
+      "location": {
+        "es": "México",
+        "en": "Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Participación en el proyecto SEDI (Inter System Expedition Documents) para el sistema de justicia de la República de Honduras.",
+          "Desarrollo de módulos complejos de escritorio y reportes con C#, Web Services, Enterprise Library y Composite Application Blocks."
+        ],
+        "en": [
+          "Contributed to the SEDI (Inter System Expedition Documents) justice-system project for the Republic of Honduras.",
+          "Built complex desktop modules and reporting tools using C#, Web Services, Enterprise Library, and Composite Application Blocks."
+        ]
+      },
+      "tech": ["C#", "Web Services", "Enterprise Library", "Desktop Apps"]
+    },
+    {
+      "company": "Universidad Autónoma de Baja California (UABC)",
+      "role": {
+        "es": "Profesor",
+        "en": "Instructor"
+      },
+      "period": {
+        "es": "Diciembre 2005 – Enero 2006",
+        "en": "December 2005 – January 2006"
+      },
+      "location": {
+        "es": "Baja California, México",
+        "en": "Baja California, Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Docencia de la materia intersemestral «Tópicos .NET», impartiendo programación en C# y entorno Visual Studio."
+        ],
+        "en": [
+          "Taught the intersemestral course 'Topics in .NET', covering C# programming and the Visual Studio IDE."
+        ]
+      },
+      "tech": ["C#", ".NET", "Teaching"]
+    },
+    {
+      "company": "Servicios de Desarrollo de Software (e-SDS)",
+      "role": {
+        "es": "Desarrollador Desktop / Web y Líder de Desarrollo",
+        "en": "Desktop / Web Developer & Development Lead"
+      },
+      "period": {
+        "es": "Marzo 2004 – Noviembre 2005",
+        "en": "March 2004 – November 2005"
+      },
+      "location": {
+        "es": "México",
+        "en": "Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Levantamiento de requerimientos, análisis y diseño de bases de datos, estimación de tiempos y coordinación de tareas.",
+          "Líder de desarrollo del sistema PRIOR para la empresa de investigación de mercados FOCUS, usando C# .NET, ASP.NET y Oracle 9i/10i."
+        ],
+        "en": [
+          "Led requirements gathering, database analysis and design, time estimation, and task allocation.",
+          "Development Lead for the PRIOR market-research system for FOCUS, built with C# .NET, ASP.NET, and Oracle 9i/10i."
+        ]
+      },
+      "tech": ["C# .NET", "ASP.NET", "Oracle 9i/10i", "Tech Lead"]
+    },
+    {
+      "company": "Gobierno del Estado de Baja California",
+      "role": {
+        "es": "Analista de Sistemas",
+        "en": "Systems Analyst"
+      },
+      "period": {
+        "es": "Junio 2003 – Marzo 2004",
+        "en": "June 2003 – March 2004"
+      },
+      "location": {
+        "es": "Baja California, México",
+        "en": "Baja California, Mexico"
+      },
+      "bullets": {
+        "es": [
+          "Responsable del Sistema de Ingresos: atención a usuarios, implementación de módulos y corrección de incidencias.",
+          "Apoyo en sistemas de Vivienda (SAV), Inversión Pública (SINVP) y Egresos utilizando PowerBuilder y Oracle 8i."
+        ],
+        "en": [
+          "Managed the Income System: user support, module implementation, and defect resolution.",
+          "Supported Supportive Housing (SAV), Public Investment (SINVP), and Egress systems using PowerBuilder and Oracle 8i."
+        ]
+      },
+      "tech": ["PowerBuilder", "Oracle 8i", "Systems Analysis"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "CETYS Universidad",
+      "degree": {
+        "es": "Maestría en Ciencias de Cómputo Distribuido",
+        "en": "Master's Degree, Distributed Computing Sciences"
+      },
+      "period": "2013 – 2017"
+    },
+    {
+      "institution": "Instituto Tecnológico de Mexicali",
+      "degree": {
+        "es": "Ingeniería en Sistemas Computacionales",
+        "en": "B.Sc. in Computer Systems Engineering"
+      },
+      "period": "1997 – 2002"
+    },
+    {
+      "institution": "Universidad Autónoma de Baja California (UABC) – Facultad de Idiomas",
+      "degree": {
+        "es": "Certificat d’attestation / Attestation de stage intensif de français (Lengua Francesa)",
+        "en": "Certificat d’attestation / Intensive French Language Certificate"
+      },
+      "period": "2006 – 2009"
+    },
+    {
+      "institution": "CETYS Universidad – English Language Center",
+      "degree": {
+        "es": "Certificado C1 Oxford Tutorial College (Acreditación MXBCN00451153)",
+        "en": "C1 Oxford Tutorial College Certificate (Accreditation MXBCN00451153)"
+      },
+      "period": "C1"
+    }
+  ],
+  "certifications": [
+    "NestJS + Microservicios: Aplicaciones escalables y modulares",
+    "NestJS + Reportes: Genera PDFs desde Node",
+    "Spring Framework 5: Creando web app de cero a experto",
+    "Getting Started with Kanban for Software Development",
+    "GIT + GitHub: Todo un sistema de control de versiones de cero"
+  ],
+  "languages": [
+    {
+      "name": { "es": "Español", "en": "Spanish" },
+      "level": { "es": "Nativo", "en": "Native" }
+    },
+    {
+      "name": { "es": "Inglés", "en": "English" },
+      "level": { "es": "Profesional completo (C1)", "en": "Full Professional (C1)" }
+    },
+    {
+      "name": { "es": "Francés", "en": "French" },
+      "level": { "es": "Intermedio laboral", "en": "Limited Working" }
+    }
+  ]
+}
